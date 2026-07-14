@@ -30,6 +30,7 @@
 - [Kriteria Kurasi](#kriteria-kurasi)
 - [Lisensi](#lisensi)
 - [Ucapan Terima Kasih](#ucapan-terima-kasih)
+- [Proyek Open Source Rekomendasi](#proyek-open-source-rekomendasi)
 
 ## Mengapa Daftar Ini Ada
 
@@ -53,7 +54,7 @@
 |---|---:|
 | Total Skill | 48 |
 | Kategori | 8 |
-| Terakhir diperbarui | 2026-07-08 |
+| Terakhir diperbarui | 2026-07-14 |
 
 ## Skill Unggulan
 
@@ -498,6 +499,13 @@ Repository ini dirilis di bawah lisensi repository. Nama Skill dan konten tertau
 ## Ucapan Terima Kasih
 
 Terima kasih kepada pembuat direktori Skill, maintainer open-source, dan komunitas Claude Code yang membuat workflow Agent mudah ditemukan.
+
+## Proyek Open Source Rekomendasi
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

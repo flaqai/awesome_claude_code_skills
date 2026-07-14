@@ -30,6 +30,7 @@
 - [Curation Criteria](#curation-criteria)
 - [License](#license)
 - [Acknowledgements](#acknowledgements)
+- [Recommended Open-Source Projects](#recommended-open-source-projects)
 
 ## Why This List
 
@@ -53,7 +54,7 @@
 |---|---:|
 | Total skills | 48 |
 | Categories | 8 |
-| Last updated | 2026-07-08 |
+| Last updated | 2026-07-14 |
 
 ## Featured Skills
 
@@ -498,6 +499,13 @@ This repository is released under the repository license. Skill names and linked
 ## Acknowledgements
 
 Thanks to the skill directory builders, open-source maintainers, and Claude Code community members who make reusable agent workflows easier to discover.
+
+## Recommended Open-Source Projects
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

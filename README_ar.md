@@ -30,6 +30,7 @@
 - [معايير الاختيار](#معايير-الاختيار)
 - [الترخيص](#الترخيص)
 - [شكر وتقدير](#شكر-وتقدير)
+- [مشاريع مفتوحة المصدر موصى بها](#مشاريع-مفتوحة-المصدر-موصى-بها)
 
 ## لماذا هذه القائمة
 
@@ -53,7 +54,7 @@
 |---|---:|
 | إجمالي Skills | 48 |
 | الفئات | 8 |
-| آخر تحديث | 2026-07-08 |
+| آخر تحديث | 2026-07-14 |
 
 ## Skills مميزة
 
@@ -498,6 +499,13 @@
 ## شكر وتقدير
 
 شكرًا لبناة أدلة Skills ومشرفي open-source ومجتمع Claude Code الذين يجعلون سير عمل Agent القابلة لإعادة الاستخدام أسهل اكتشافًا.
+
+## مشاريع مفتوحة المصدر موصى بها
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

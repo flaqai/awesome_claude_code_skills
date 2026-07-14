@@ -30,6 +30,7 @@
 - [Critères de sélection](#critères-de-sélection)
 - [Licence](#licence)
 - [Remerciements](#remerciements)
+- [Projets open source recommandés](#projets-open-source-recommandés)
 
 ## Pourquoi cette liste
 
@@ -53,7 +54,7 @@
 |---|---:|
 | Total Skills | 48 |
 | Catégories | 8 |
-| Dernière mise à jour | 2026-07-08 |
+| Dernière mise à jour | 2026-07-14 |
 
 ## Skills en vedette
 
@@ -498,6 +499,13 @@ Ce dépôt est publié sous la licence du dépôt. Les noms de Skills et contenu
 ## Remerciements
 
 Merci aux créateurs d’annuaires de Skills, mainteneurs open-source et membres de la communauté Claude Code qui facilitent la découverte de workflows Agent réutilisables.
+
+## Projets open source recommandés
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

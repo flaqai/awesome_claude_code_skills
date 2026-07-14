@@ -30,6 +30,7 @@
 - [Критерии отбора](#критерии-отбора)
 - [Лицензия](#лицензия)
 - [Благодарности](#благодарности)
+- [Рекомендуемые проекты с открытым исходным кодом](#рекомендуемые-проекты-с-открытым-исходным-кодом)
 
 ## Зачем этот список
 
@@ -53,7 +54,7 @@
 |---|---:|
 | Всего Skills | 48 |
 | Категории | 8 |
-| Последнее обновление | 2026-07-08 |
+| Последнее обновление | 2026-07-14 |
 
 ## Избранные Skills
 
@@ -498,6 +499,13 @@ Skill для SEO, текстов, launch-материалов, кампаний 
 ## Благодарности
 
 Спасибо создателям каталогов Skill, open-source мейнтейнерам и сообществу Claude Code за то, что переиспользуемые Agent workflows легче находить.
+
+## Рекомендуемые проекты с открытым исходным кодом
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

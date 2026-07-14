@@ -30,6 +30,7 @@
 - [収録基準](#収録基準)
 - [ライセンス](#ライセンス)
 - [謝辞](#謝辞)
+- [おすすめのオープンソースプロジェクト](#おすすめのオープンソースプロジェクト)
 
 ## このリストについて
 
@@ -53,7 +54,7 @@
 |---|---:|
 | Skill 数 | 48 |
 | カテゴリ数 | 8 |
-| 最終更新 | 2026-07-08 |
+| 最終更新 | 2026-07-14 |
 
 ## 注目 Skill
 
@@ -498,6 +499,13 @@ SEO、コピー、ローンチ素材、キャンペーン、成長ワークフ�
 ## 謝辞
 
 再利用可能な Agent ワークフローを見つけやすくしてくれる Skill ディレクトリ運営者、OSS メンテナ、Claude Code コミュニティに感謝します。
+
+## おすすめのオープンソースプロジェクト
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

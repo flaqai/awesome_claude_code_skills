@@ -7,6 +7,12 @@ import { readmeAllSectionTitle } from "./readme-section-anchors.mjs";
 const __filename = fileURLToPath(import.meta.url);
 const rootDir = path.resolve(path.dirname(__filename), "..");
 const dataPath = path.join(rootDir, "data", "skills.json");
+const recommendedOpenSourceProjects = [
+  ["flaqai/Awesome_SEO_Writing_Skill", "https://github.com/flaqai/Awesome_SEO_Writing_Skill"],
+  ["flaqai/awesome_claude_code_skills", "https://github.com/flaqai/awesome_claude_code_skills"],
+  ["flaqai/awesome_codex_skills", "https://github.com/flaqai/awesome_codex_skills"],
+  ["flaqai/flaq-saas-template", "https://github.com/flaqai/flaq-saas-template"]
+];
 
 const ui = {
   "en": {
@@ -42,6 +48,7 @@ const ui = {
     "licenseBody": "This repository is released under the repository license. Skill names and linked content belong to their respective owners.",
     "acknowledgements": "Acknowledgements",
     "acknowledgementsBody": "Thanks to the skill directory builders, open-source maintainers, and Claude Code community members who make reusable agent workflows easier to discover.",
+    "recommendedOpenSourceProjects": "Recommended Open-Source Projects",
     "tags": "Tags",
     "source": "Source",
     "popularity": "Popularity",
@@ -86,6 +93,7 @@ const ui = {
     "licenseBody": "本仓库遵循仓库许可证发布。Skill 名称和链接内容归各自所有者所有。",
     "acknowledgements": "致谢",
     "acknowledgementsBody": "感谢各类 Skill 目录、开源维护者和 Claude Code 社区，让可复用 Agent 工作流更容易被发现。",
+    "recommendedOpenSourceProjects": "推荐的开源项目",
     "tags": "标签",
     "source": "来源",
     "popularity": "热度",
@@ -130,6 +138,7 @@ const ui = {
     "licenseBody": "本倉庫依照倉庫授權發布。Skill 名稱和連結內容歸各自所有者所有。",
     "acknowledgements": "致謝",
     "acknowledgementsBody": "感謝各類 Skill 目錄、開源維護者和 Claude Code 社群，讓可復用 Agent 工作流更容易被發現。",
+    "recommendedOpenSourceProjects": "推薦的開源專案",
     "tags": "標籤",
     "source": "來源",
     "popularity": "熱度",
@@ -174,6 +183,7 @@ const ui = {
     "licenseBody": "このリポジトリはリポジトリのライセンスに従います。Skill 名称とリンク先コンテンツは各所有者に帰属します。",
     "acknowledgements": "謝辞",
     "acknowledgementsBody": "再利用可能な Agent ワークフローを見つけやすくしてくれる Skill ディレクトリ運営者、OSS メンテナ、Claude Code コミュニティに感謝します。",
+    "recommendedOpenSourceProjects": "おすすめのオープンソースプロジェクト",
     "tags": "タグ",
     "source": "ソース",
     "popularity": "人気指標",
@@ -218,6 +228,7 @@ const ui = {
     "licenseBody": "이 저장소는 저장소 라이선스에 따라 배포됩니다. Skill 이름과 링크된 콘텐츠는 각 소유자에게 속합니다.",
     "acknowledgements": "감사의 말",
     "acknowledgementsBody": "재사용 가능한 Agent 워크플로를 쉽게 찾을 수 있게 해 준 Skill 디렉터리 운영자, 오픈소스 메인테이너, Claude Code 커뮤니티에 감사합니다.",
+    "recommendedOpenSourceProjects": "추천 오픈 소스 프로젝트",
     "tags": "태그",
     "source": "출처",
     "popularity": "인기 지표",
@@ -262,6 +273,7 @@ const ui = {
     "licenseBody": "Repository นี้เผยแพร่ภายใต้ license ของ repo ชื่อ Skill และเนื้อหาที่ลิงก์เป็นของเจ้าของเดิม",
     "acknowledgements": "ขอบคุณ",
     "acknowledgementsBody": "ขอบคุณผู้สร้าง skill directory, maintainer open-source และชุมชน Claude Code ที่ทำให้ workflow ของ Agent ค้นหาได้ง่ายขึ้น",
+    "recommendedOpenSourceProjects": "โปรเจกต์โอเพนซอร์สแนะนำ",
     "tags": "แท็ก",
     "source": "แหล่งที่มา",
     "popularity": "ความนิยม",
@@ -306,6 +318,7 @@ const ui = {
     "licenseBody": "Repo này phát hành theo giấy phép của repository. Tên Skill và nội dung liên kết thuộc về chủ sở hữu tương ứng.",
     "acknowledgements": "Lời cảm ơn",
     "acknowledgementsBody": "Cảm ơn các nhà xây dựng thư mục Skill, maintainer open-source và cộng đồng Claude Code đã giúp workflow Agent dễ khám phá hơn.",
+    "recommendedOpenSourceProjects": "Dự án mã nguồn mở được đề xuất",
     "tags": "Thẻ",
     "source": "Nguồn",
     "popularity": "Độ phổ biến",
@@ -350,6 +363,7 @@ const ui = {
     "licenseBody": "Repository ini dirilis di bawah lisensi repository. Nama Skill dan konten tertaut milik pemilik masing-masing.",
     "acknowledgements": "Ucapan Terima Kasih",
     "acknowledgementsBody": "Terima kasih kepada pembuat direktori Skill, maintainer open-source, dan komunitas Claude Code yang membuat workflow Agent mudah ditemukan.",
+    "recommendedOpenSourceProjects": "Proyek Open Source Rekomendasi",
     "tags": "Tag",
     "source": "Sumber",
     "popularity": "Popularitas",
@@ -394,6 +408,7 @@ const ui = {
     "licenseBody": "Este repositorio se publica bajo la licencia del repositorio. Los nombres de Skills y contenidos enlazados pertenecen a sus dueños.",
     "acknowledgements": "Agradecimientos",
     "acknowledgementsBody": "Gracias a los creadores de directorios de Skills, mantenedores open-source y comunidad Claude Code por facilitar el descubrimiento de workflows reutilizables.",
+    "recommendedOpenSourceProjects": "Proyectos de código abierto recomendados",
     "tags": "Etiquetas",
     "source": "Fuente",
     "popularity": "Popularidad",
@@ -438,6 +453,7 @@ const ui = {
     "licenseBody": "Ce dépôt est publié sous la licence du dépôt. Les noms de Skills et contenus liés appartiennent à leurs propriétaires.",
     "acknowledgements": "Remerciements",
     "acknowledgementsBody": "Merci aux créateurs d’annuaires de Skills, mainteneurs open-source et membres de la communauté Claude Code qui facilitent la découverte de workflows Agent réutilisables.",
+    "recommendedOpenSourceProjects": "Projets open source recommandés",
     "tags": "Tags",
     "source": "Source",
     "popularity": "Popularité",
@@ -482,6 +498,7 @@ const ui = {
     "licenseBody": "Dieses Repository steht unter der Repository-Lizenz. Skill-Namen und verlinkte Inhalte gehören ihren jeweiligen Eigentümern.",
     "acknowledgements": "Danksagung",
     "acknowledgementsBody": "Danke an Skill-Verzeichnis-Ersteller, Open-Source-Maintainer und die Claude Code-Community, die wiederverwendbare Agent-Workflows leichter auffindbar machen.",
+    "recommendedOpenSourceProjects": "Empfohlene Open-Source-Projekte",
     "tags": "Tags",
     "source": "Quelle",
     "popularity": "Popularität",
@@ -526,6 +543,7 @@ const ui = {
     "licenseBody": "Questo repository è rilasciato sotto la licenza del repository. Nomi Skill e contenuti collegati appartengono ai rispettivi proprietari.",
     "acknowledgements": "Ringraziamenti",
     "acknowledgementsBody": "Grazie ai creatori di directory Skill, maintainer open-source e community Claude Code che rendono più scopribili workflow Agent riutilizzabili.",
+    "recommendedOpenSourceProjects": "Progetti open source consigliati",
     "tags": "Tag",
     "source": "Fonte",
     "popularity": "Popolarità",
@@ -570,6 +588,7 @@ const ui = {
     "licenseBody": "Este repositório é lançado sob a licença do repositório. Nomes de Skills e conteúdos vinculados pertencem aos respectivos donos.",
     "acknowledgements": "Agradecimentos",
     "acknowledgementsBody": "Obrigado aos criadores de diretórios de Skills, mantenedores open-source e comunidade Claude Code por facilitar a descoberta de workflows Agent reutilizáveis.",
+    "recommendedOpenSourceProjects": "Projetos open source recomendados",
     "tags": "Tags",
     "source": "Fonte",
     "popularity": "Popularidade",
@@ -614,6 +633,7 @@ const ui = {
     "licenseBody": "Репозиторий распространяется по его лицензии. Названия Skills и связанный контент принадлежат их владельцам.",
     "acknowledgements": "Благодарности",
     "acknowledgementsBody": "Спасибо создателям каталогов Skill, open-source мейнтейнерам и сообществу Claude Code за то, что переиспользуемые Agent workflows легче находить.",
+    "recommendedOpenSourceProjects": "Рекомендуемые проекты с открытым исходным кодом",
     "tags": "Теги",
     "source": "Источник",
     "popularity": "Популярность",
@@ -658,6 +678,7 @@ const ui = {
     "licenseBody": "يصدر هذا المستودع وفق ترخيصه. أسماء Skills والمحتوى المرتبط تعود إلى مالكيها.",
     "acknowledgements": "شكر وتقدير",
     "acknowledgementsBody": "شكرًا لبناة أدلة Skills ومشرفي open-source ومجتمع Claude Code الذين يجعلون سير عمل Agent القابلة لإعادة الاستخدام أسهل اكتشافًا.",
+    "recommendedOpenSourceProjects": "مشاريع مفتوحة المصدر موصى بها",
     "tags": "الوسوم",
     "source": "المصدر",
     "popularity": "الشعبية",
@@ -856,7 +877,8 @@ function renderReadme(data, langCode) {
     t.contribute,
     t.curation,
     t.license,
-    t.acknowledgements
+    t.acknowledgements,
+    t.recommendedOpenSourceProjects
   ];
 
   const lines = [
@@ -967,6 +989,10 @@ function renderReadme(data, langCode) {
     `## ${t.acknowledgements}`,
     "",
     t.acknowledgementsBody,
+    "",
+    `## ${t.recommendedOpenSourceProjects}`,
+    "",
+    ...recommendedOpenSourceProjects.map(([name, url]) => `- [${name}](${url})`),
     "",
     "---",
     "",

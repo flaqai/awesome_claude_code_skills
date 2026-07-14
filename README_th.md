@@ -30,6 +30,7 @@
 - [เกณฑ์การคัดเลือก](#เกณฑ์การคัดเลือก)
 - [สัญญาอนุญาต](#สัญญาอนุญาต)
 - [ขอบคุณ](#ขอบคุณ)
+- [โปรเจกต์โอเพนซอร์สแนะนำ](#โปรเจกต์โอเพนซอร์สแนะนำ)
 
 ## ทำไมต้องมีรายการนี้
 
@@ -53,7 +54,7 @@
 |---|---:|
 | จำนวน Skill | 48 |
 | จำนวนหมวดหมู่ | 8 |
-| อัปเดตล่าสุด | 2026-07-08 |
+| อัปเดตล่าสุด | 2026-07-14 |
 
 ## Skill แนะนำ
 
@@ -498,6 +499,13 @@ Repository นี้เผยแพร่ภายใต้ license ของ re
 ## ขอบคุณ
 
 ขอบคุณผู้สร้าง skill directory, maintainer open-source และชุมชน Claude Code ที่ทำให้ workflow ของ Agent ค้นหาได้ง่ายขึ้น
+
+## โปรเจกต์โอเพนซอร์สแนะนำ
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

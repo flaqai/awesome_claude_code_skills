@@ -30,6 +30,7 @@
 - [Tiêu chí tuyển chọn](#tiêu-chí-tuyển-chọn)
 - [Giấy phép](#giấy-phép)
 - [Lời cảm ơn](#lời-cảm-ơn)
+- [Dự án mã nguồn mở được đề xuất](#dự-án-mã-nguồn-mở-được-đề-xuất)
 
 ## Vì sao có danh sách này
 
@@ -53,7 +54,7 @@
 |---|---:|
 | Tổng số Skill | 48 |
 | Số danh mục | 8 |
-| Cập nhật cuối | 2026-07-08 |
+| Cập nhật cuối | 2026-07-14 |
 
 ## Skill nổi bật
 
@@ -498,6 +499,13 @@ Repo này phát hành theo giấy phép của repository. Tên Skill và nội d
 ## Lời cảm ơn
 
 Cảm ơn các nhà xây dựng thư mục Skill, maintainer open-source và cộng đồng Claude Code đã giúp workflow Agent dễ khám phá hơn.
+
+## Dự án mã nguồn mở được đề xuất
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

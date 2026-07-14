@@ -34,6 +34,7 @@
 - [收錄標準](#收錄標準)
 - [授權](#授權)
 - [致謝](#致謝)
+- [推薦的開源專案](#推薦的開源專案)
 
 ## 為什麼做這個列表
 
@@ -58,7 +59,7 @@
 | Skill 總數 | 68 |
 | 分類數 | 8 |
 | 中文原生 Skill | 20 |
-| 最後更新 | 2026-07-08 |
+| 最後更新 | 2026-07-14 |
 
 ## 精選 Skill
 
@@ -645,6 +646,13 @@
 ## 致謝
 
 感謝各類 Skill 目錄、開源維護者和 Claude Code 社群，讓可復用 Agent 工作流更容易被發現。
+
+## 推薦的開源專案
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

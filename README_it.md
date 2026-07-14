@@ -30,6 +30,7 @@
 - [Criteri di selezione](#criteri-di-selezione)
 - [Licenza](#licenza)
 - [Ringraziamenti](#ringraziamenti)
+- [Progetti open source consigliati](#progetti-open-source-consigliati)
 
 ## Perché questa lista
 
@@ -53,7 +54,7 @@
 |---|---:|
 | Skill totali | 48 |
 | Categorie | 8 |
-| Ultimo aggiornamento | 2026-07-08 |
+| Ultimo aggiornamento | 2026-07-14 |
 
 ## Skill in evidenza
 
@@ -498,6 +499,13 @@ Questo repository è rilasciato sotto la licenza del repository. Nomi Skill e co
 ## Ringraziamenti
 
 Grazie ai creatori di directory Skill, maintainer open-source e community Claude Code che rendono più scopribili workflow Agent riutilizzabili.
+
+## Progetti open source consigliati
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

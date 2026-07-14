@@ -30,6 +30,7 @@
 - [Criterios de curación](#criterios-de-curación)
 - [Licencia](#licencia)
 - [Agradecimientos](#agradecimientos)
+- [Proyectos de código abierto recomendados](#proyectos-de-código-abierto-recomendados)
 
 ## Por qué existe esta lista
 
@@ -53,7 +54,7 @@
 |---|---:|
 | Total de Skills | 48 |
 | Categorías | 8 |
-| Última actualización | 2026-07-08 |
+| Última actualización | 2026-07-14 |
 
 ## Skills destacados
 
@@ -498,6 +499,13 @@ Este repositorio se publica bajo la licencia del repositorio. Los nombres de Ski
 ## Agradecimientos
 
 Gracias a los creadores de directorios de Skills, mantenedores open-source y comunidad Claude Code por facilitar el descubrimiento de workflows reutilizables.
+
+## Proyectos de código abierto recomendados
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 

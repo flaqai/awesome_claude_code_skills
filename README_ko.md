@@ -30,6 +30,7 @@
 - [선정 기준](#선정-기준)
 - [라이선스](#라이선스)
 - [감사의 말](#감사의-말)
+- [추천 오픈 소스 프로젝트](#추천-오픈-소스-프로젝트)
 
 ## 이 목록을 만든 이유
 
@@ -53,7 +54,7 @@
 |---|---:|
 | Skill 수 | 48 |
 | 카테고리 수 | 8 |
-| 마지막 업데이트 | 2026-07-08 |
+| 마지막 업데이트 | 2026-07-14 |
 
 ## 추천 Skill
 
@@ -498,6 +499,13 @@ SEO, 카피, 출시 자료, 캠페인, 성장 워크플로를 위한 Skill입니
 ## 감사의 말
 
 재사용 가능한 Agent 워크플로를 쉽게 찾을 수 있게 해 준 Skill 디렉터리 운영자, 오픈소스 메인테이너, Claude Code 커뮤니티에 감사합니다.
+
+## 추천 오픈 소스 프로젝트
+
+- [flaqai/Awesome_SEO_Writing_Skill](https://github.com/flaqai/Awesome_SEO_Writing_Skill)
+- [flaqai/awesome_claude_code_skills](https://github.com/flaqai/awesome_claude_code_skills)
+- [flaqai/awesome_codex_skills](https://github.com/flaqai/awesome_codex_skills)
+- [flaqai/flaq-saas-template](https://github.com/flaqai/flaq-saas-template)
 
 ---
 
